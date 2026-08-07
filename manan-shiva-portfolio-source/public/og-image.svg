@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#071018"/>
+  <rect x="78" y="86" width="1044" height="458" rx="28" fill="#0d1822" stroke="#29404a"/>
+  <text x="130" y="245" fill="#f4f7fb" font-family="Inter,Arial" font-size="74" font-weight="700">Manan Shiva</text>
+  <text x="132" y="318" fill="#36d1bf" font-family="Inter,Arial" font-size="34">Software Engineering - Analytics - Machine Learning</text>
+  <text x="132" y="390" fill="#a9b4c2" font-family="Inter,Arial" font-size="28">SQL, Python, Power BI, Streamlit, ETL, Dashboards</text>
+</svg>
